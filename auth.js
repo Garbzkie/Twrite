@@ -30,7 +30,5 @@ if (ownerOnlyContent) {
 if (authenticatedContent) {
     if (currentRole === "student" || isOwner) {
         authenticatedContent.hidden = false;
-    } else {
-        window.location.replace("login.html?account=student&returnTo=findlodging.html");
     }
 }
