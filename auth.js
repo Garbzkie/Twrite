@@ -8,11 +8,17 @@ const loginLink = document.querySelector("#login-nav");
 const logoutLink = document.querySelector("#logout-nav");
 const ownerOnlyContent = document.querySelector("[data-owner-only]");
 const authenticatedContent = document.querySelector("[data-authenticated-only]");
+const lodgingLinks = document.querySelectorAll('a[href="findlodging.html"]');
 
 if (ownerRentLink) ownerRentLink.hidden = !isOwner;
 if (ownerRentCallToAction) ownerRentCallToAction.hidden = !isOwner;
 if (loginLink) loginLink.hidden = isAuthenticated;
 if (logoutLink) logoutLink.hidden = !isAuthenticated;
+if (!isAuthenticated) {
+    for (const link of lodgingLinks) {
+        link.href = "login.html?account=student&returnTo=findlodging.html";
+    }
+}
 
 if (logoutLink) {
     logoutLink.addEventListener("click", () => {
