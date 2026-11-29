@@ -1,5 +1,7 @@
 const currentRole = localStorage.getItem("rentmeRole") || sessionStorage.getItem("rentmeRole");
 const isOwner = currentRole === "owner";
+const isStudent = currentRole === "student";
+const isAuthenticated = isStudent || isOwner;
 const ownerRentLink = document.querySelector("#owner-rent-nav");
 const ownerRentCallToAction = document.querySelector("#owner-rent-cta");
 const loginLink = document.querySelector("#login-nav");
@@ -9,8 +11,8 @@ const authenticatedContent = document.querySelector("[data-authenticated-only]")
 
 if (ownerRentLink) ownerRentLink.hidden = !isOwner;
 if (ownerRentCallToAction) ownerRentCallToAction.hidden = !isOwner;
-if (loginLink) loginLink.hidden = Boolean(currentRole);
-if (logoutLink) logoutLink.hidden = !currentRole;
+if (loginLink) loginLink.hidden = isAuthenticated;
+if (logoutLink) logoutLink.hidden = !isAuthenticated;
 
 if (logoutLink) {
     logoutLink.addEventListener("click", () => {
@@ -28,7 +30,9 @@ if (ownerOnlyContent) {
 }
 
 if (authenticatedContent) {
-    if (currentRole === "student" || isOwner) {
+    if (isAuthenticated) {
         authenticatedContent.hidden = false;
+    } else {
+        window.location.replace("login.html?account=student&returnTo=findlodging.html");
     }
 }
