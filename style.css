@@ -198,27 +198,59 @@ header.site-header {
 	display: flex;
 	align-items: center;
 	justify-content: flex-end;
-	gap: clamp(17px, 2.5vw, 34px);
+	gap: 3px;
+	padding: 7px;
+	border: 1px solid rgb(26 66 138 / 8%);
+	border-radius: 18px;
+	background: linear-gradient(135deg, rgb(255 255 255 / 92%), rgb(244 247 250 / 72%));
+	box-shadow:
+		0 8px 24px rgb(26 66 138 / 8%),
+		inset 0 1px 0 rgb(255 255 255 / 92%);
+	backdrop-filter: blur(14px);
 }
 
 .primary-nav .nav-link {
-	padding: 27px 0 24px;
-	border-bottom: 3px solid transparent;
+	position: relative;
+	isolation: isolate;
+	padding: 9px clamp(7px, .72vw, 12px);
+	border: 1px solid transparent;
+	border-radius: 12px;
 	color: #43536a;
 	background: transparent;
 	font-size: 13px;
 	font-weight: 600;
 	text-decoration: none;
 	white-space: nowrap;
-	transition: color .18s ease, border-color .18s ease;
+	transition:
+		color .22s ease,
+		background .22s ease,
+		border-color .22s ease,
+		box-shadow .22s ease,
+		transform .22s ease;
 }
 
 .primary-nav .nav-link:hover,
 .primary-nav .nav-link:focus-visible,
 .primary-nav .nav-link.is-current {
 	color: var(--navy);
-	border-bottom-color: var(--sky);
-	background: transparent;
+	border-color: rgb(255 255 255 / 88%);
+	background: rgb(255 255 255 / 82%);
+	box-shadow:
+		0 5px 14px rgb(26 66 138 / 11%),
+		inset 0 1px 0 #fff;
+	transform: translateY(-1px);
+}
+
+.primary-nav .nav-link.is-current::after {
+	content: "";
+	position: absolute;
+	right: 12px;
+	bottom: 4px;
+	left: 12px;
+	height: 2px;
+	border-radius: 999px;
+	background: linear-gradient(90deg, var(--sky), #63cfe9);
+	box-shadow: 0 2px 8px rgb(0 163 224 / 35%);
 }
 
 .brand:focus-visible,
@@ -1922,11 +1954,12 @@ body.content-page .privacy-block > p {
 	}
 
 	.primary-nav {
-		gap: clamp(12px, 2vw, 20px);
+		gap: 2px;
 	}
 
 	.primary-nav .nav-link {
 		font-size: 12px;
+		padding-inline: 6px;
 	}
 
 	.hero-inner {
@@ -2011,6 +2044,12 @@ body.content-page .privacy-block > p {
 		display: grid;
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		gap: 4px 8px;
+		padding: 0;
+		border: 0;
+		border-radius: 0;
+		background: transparent;
+		box-shadow: none;
+		backdrop-filter: none;
 	}
 
 	.primary-nav .nav-link {
@@ -2033,6 +2072,12 @@ body.content-page .privacy-block > p {
 	.primary-nav .nav-link.is-current {
 		border-color: #b6ddec;
 		background: #eaf6fb;
+		box-shadow: none;
+		transform: none;
+	}
+
+	.primary-nav .nav-link.is-current::after {
+		display: none;
 	}
 
 	.primary-nav .nav-link:focus-visible {
