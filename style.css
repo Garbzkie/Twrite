@@ -4,16 +4,16 @@
  */
 :root {
 	/* Brand colors */
-	--navy: #1A428A;
-	--sky: #00A3E0;
-	--sky-dark: #0088c5;
+	--navy: #183149;
+	--sky: #58A6A6;
+	--sky-dark: #3D8587;
 
 	/* Text and surface colors */
-	--ink: #20334b;
-	--muted: #64758a;
-	--line: #e2eaf1;
-	--surface: #ffffff;
-	--soft: #F4F7FA;
+	--ink: #263943;
+	--muted: #68777c;
+	--line: #dde5df;
+	--surface: #fffdf8;
+	--soft: #F2F1E8;
 
 	/* Feature badge colors */
 	--green: #28b88a;
@@ -139,9 +139,9 @@ header.site-header {
 	z-index: 20;
 	padding: 0;
 	color: var(--ink);
-	background: rgb(255 255 255 / 96%);
-	border-bottom: 1px solid #e8eef4;
-	box-shadow: 0 3px 14px rgb(26 66 138 / 5%);
+	background: rgb(255 253 248 / 96%);
+	border-bottom: 1px solid #dfe5de;
+	box-shadow: 0 3px 14px rgb(24 49 73 / 6%);
 	backdrop-filter: blur(12px);
 }
 
@@ -199,14 +199,15 @@ header.site-header {
 	align-items: center;
 	justify-content: flex-end;
 	gap: 3px;
-	padding: 7px;
-	border: 1px solid rgb(26 66 138 / 8%);
-	border-radius: 18px;
-	background: linear-gradient(135deg, rgb(255 255 255 / 92%), rgb(244 247 250 / 72%));
+	padding: 6px;
+	border: 1px solid rgb(24 49 73 / 10%);
+	border-radius: 999px;
+	background: linear-gradient(135deg, rgb(255 253 248 / 88%), rgb(226 232 220 / 68%));
 	box-shadow:
-		0 8px 24px rgb(26 66 138 / 8%),
-		inset 0 1px 0 rgb(255 255 255 / 92%);
-	backdrop-filter: blur(14px);
+		0 10px 30px rgb(24 49 73 / 8%),
+		inset 0 1px 0 rgb(255 255 255 / 90%);
+	backdrop-filter: blur(18px) saturate(135%);
+	-webkit-backdrop-filter: blur(18px) saturate(135%);
 }
 
 .primary-nav .nav-link {
@@ -234,9 +235,9 @@ header.site-header {
 .primary-nav .nav-link.is-current {
 	color: var(--navy);
 	border-color: rgb(255 255 255 / 88%);
-	background: rgb(255 255 255 / 82%);
+	background: rgb(255 255 255 / 92%);
 	box-shadow:
-		0 5px 14px rgb(26 66 138 / 11%),
+		0 5px 16px rgb(26 66 138 / 14%),
 		inset 0 1px 0 #fff;
 	transform: translateY(-1px);
 }
@@ -244,13 +245,13 @@ header.site-header {
 .primary-nav .nav-link.is-current::after {
 	content: "";
 	position: absolute;
-	right: 12px;
-	bottom: 4px;
-	left: 12px;
-	height: 2px;
+	right: 8px;
+	bottom: -1px;
+	left: 8px;
+	height: 3px;
 	border-radius: 999px;
 	background: linear-gradient(90deg, var(--sky), #63cfe9);
-	box-shadow: 0 2px 8px rgb(0 163 224 / 35%);
+	box-shadow: 0 2px 8px rgb(0 163 224 / 45%);
 }
 
 .brand:focus-visible,
@@ -262,7 +263,9 @@ header.site-header {
 
 /* Hero: introduction and bedroom photo */
 .hero {
-	background: var(--soft);
+	background:
+		radial-gradient(circle at 82% 18%, rgb(224 177 116 / 13%), transparent 24rem),
+		linear-gradient(135deg, #f7f5ec 0%, #edf2e9 100%);
 }
 
 .hero-inner {
@@ -573,13 +576,13 @@ header.section-heading {
 .lodging-page {
 	min-height: calc(100vh - 116px);
 	padding: 42px 0 58px;
-	background: #f7f9fc;
+	background: var(--soft);
 }
 
 .rent-page {
 	min-height: calc(100vh - 116px);
 	padding: 42px 0 58px;
-	background: #f7f9fc;
+	background: var(--soft);
 }
 
 .rent-container {
