@@ -704,6 +704,24 @@ header.site-header {
 	animation-delay: -7s;
 }
 
+.homepage-main {
+	background: var(--ambient-background);
+	background-size: 170% 170%, 170% 170%, 170% 170%, 100% 100%;
+	animation: ambient-surface-drift 22s ease-in-out infinite alternate;
+}
+
+.homepage-main > .hero,
+.homepage-main > .discover-section {
+	background: transparent;
+	animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.homepage-main {
+		animation: none;
+	}
+}
+
 @keyframes discovery-orbit {
 	from {
 		transform: translate3d(-10px, -6px, 0) scale(.96);
@@ -3046,3 +3064,4 @@ body.content-page .privacy-block > p {
  * - Update page text and FAQ answers in index.html.
  * - Adjust tablet and mobile layouts in the media queries above.
  */
+
