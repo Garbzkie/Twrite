@@ -2096,14 +2096,15 @@ body.content-page .privacy-block > p {
 @media (max-width: 680px) {
 	.header-inner {
 		width: calc(100% - 32px);
-		min-height: 64px;
-		flex-wrap: nowrap;
-		gap: 12px;
-		padding: 8px 0;
+		min-height: 0;
+		flex-wrap: wrap;
+		gap: 0;
+		padding: 8px 0 0;
 	}
 
 	.brand {
-		padding-bottom: 0;
+		width: 100%;
+		padding-bottom: 7px;
 	}
 
 	.brand-icon {
@@ -2120,27 +2121,34 @@ body.content-page .privacy-block > p {
 	}
 
 	.primary-nav {
-		width: auto;
-		max-width: calc(100% - 145px);
+		width: 100%;
+		max-width: 100%;
 		display: flex;
 		justify-content: flex-start;
 		gap: 3px;
 		overflow-x: auto;
-		padding: 4px;
+		margin-bottom: 8px;
+		padding: 4px 4px 6px;
 		border: 1px solid #cfd7c0;
 		border-radius: 999px;
 		background: #E3E8D9;
 		box-shadow: 0 6px 16px rgb(24 49 73 / 7%);
 		backdrop-filter: blur(12px);
-		scrollbar-width: none;
+		scrollbar-width: thin;
+		scrollbar-color: #9eb8c9 transparent;
 	}
 
 	.primary-nav::-webkit-scrollbar {
-		display: none;
+		height: 3px;
+	}
+
+	.primary-nav::-webkit-scrollbar-thumb {
+		border-radius: 999px;
+		background: #9eb8c9;
 	}
 
 	.primary-nav .nav-link {
-		min-height: 38px;
+		min-height: 40px;
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -2149,7 +2157,7 @@ body.content-page .privacy-block > p {
 		border: 1px solid transparent;
 		border-radius: 12px;
 		background: #E3E8D9;
-		font-size: 11px;
+		font-size: 12px;
 		line-height: 1.35;
 		text-align: center;
 		white-space: nowrap;
@@ -2188,28 +2196,28 @@ body.content-page .privacy-block > p {
 	.hero-inner {
 		width: calc(100% - 36px);
 		min-height: 0;
-		grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
-		gap: 16px;
-		padding: 24px 0;
+		grid-template-columns: 1fr;
+		gap: 24px;
+		padding: 30px 0;
 	}
 
 	.hero-copy {
-		max-width: 570px;
+		max-width: 600px;
 		padding: 0;
 	}
 
 	.hero h1 {
 		margin-bottom: 12px;
-		font-size: clamp(1.75rem, 7vw, 2.6rem);
+		font-size: clamp(2rem, 9vw, 2.8rem);
 	}
 
 	.hero-copy > p:not(.eyebrow) {
-		font-size: 12px;
-		line-height: 1.5;
+		font-size: 14px;
+		line-height: 1.6;
 	}
 
 	.hero-copy > .hero-lead {
-		font-size: 14px !important;
+		font-size: 16px !important;
 	}
 
 	.hero-actions {
@@ -2220,21 +2228,21 @@ body.content-page .privacy-block > p {
 
 	.button {
 		width: 100%;
-		min-height: 40px;
-		padding: 0 8px;
-		font-size: 10px;
+		min-height: 46px;
+		padding: 0 12px;
+		font-size: 12px;
 		text-align: center;
 	}
 
 	.hero-trust {
-		margin-top: 12px;
+		margin-top: 14px;
 		align-items: flex-start;
-		font-size: 9px;
+		font-size: 11px;
 		line-height: 1.35;
 	}
 
 	.hero-visual {
-		width: min(100%, 418px);
+		width: min(100%, 560px);
 		margin: 0 auto;
 	}
 
@@ -2544,3 +2552,4 @@ body.content-page .privacy-block > p {
  * - Update page text and FAQ answers in index.html.
  * - Adjust tablet and mobile layouts in the media queries above.
  */
+
