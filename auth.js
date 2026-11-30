@@ -20,6 +20,11 @@ function closeMobileNavigation() {
 }
 
 if (mobileMenuButton && primaryNavigation) {
+    const mobileMoreButton = document.querySelector("#mobile-more-button");
+    if (mobileMoreButton) {
+        mobileMoreButton.addEventListener("click", () => mobileMenuButton.click());
+    }
+
     mobileMenuButton.addEventListener("click", () => {
         const isOpen = mobileMenuButton.getAttribute("aria-expanded") === "true";
         mobileMenuButton.setAttribute("aria-expanded", String(!isOpen));
@@ -126,3 +131,4 @@ if (authenticatedContent) {
         window.location.replace("login.html?account=student&returnTo=findlodging.html");
     }
 }
+
