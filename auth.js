@@ -37,7 +37,7 @@ if (mobileMenuButton && primaryNavigation) {
     }
 
     document.addEventListener("click", (event) => {
-        if (!event.target.closest(".site-header")) closeMobileNavigation();
+        if (!event.target.closest(".site-header, #mobile-more-button")) closeMobileNavigation();
     });
 
     document.addEventListener("keydown", (event) => {
@@ -131,4 +131,3 @@ if (authenticatedContent) {
         window.location.replace("login.html?account=student&returnTo=findlodging.html");
     }
 }
-
