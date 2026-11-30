@@ -6,7 +6,7 @@
     <meta name="description" content="Find affordable lodging, boarding houses, and rooms near your school with RENTME.">
     <meta name="theme-color" content="#1A428A">
     <title>RENTME | Your Budget, Your Place.</title>
-    <link rel="stylesheet" href="style.css?v=25">
+    <link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -40,15 +40,13 @@
         <section class="hero" id="home" aria-labelledby="hero-title">
             <div class="hero-inner">
                 <div class="hero-copy">
-                    <div class="hero-intro">
-                        <p class="eyebrow"><span class="eyebrow-dot"></span> A better start to student life</p>
-                        <h1 id="hero-title">
-                            FIND YOUR HOME<br>
-                            AWAY FROM HOME!
-                        </h1>
-                        <p class="hero-lead">A place to stay near school shouldn’t stretch your budget.</p>
-                        <p>RENTME helps students discover affordable rooms, boarding houses, and lodging close to campus. Compare your options, find a place that fits your needs, and feel more at home while you study.</p>
-                    </div>
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> A better start to student life</p>
+                    <h1 id="hero-title">
+                        FIND YOUR HOME<br>
+                        AWAY FROM HOME!
+                    </h1>
+                    <p class="hero-lead">A place to stay near school shouldn’t stretch your budget.</p>
+                    <p>RENTME helps students discover affordable rooms, boarding houses, and lodging close to campus. Compare your options, find a place that fits your needs, and feel more at home while you study.</p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="findlodging.html">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -60,14 +58,28 @@
                         <a class="button button-outline" id="owner-rent-cta" href="rent.html" hidden>List a Room or Unit</a>
                         <a class="button button-outline" href="aboutus.html">Learn More About Us</a>
                     </div>
+                    <div class="quick-locations" aria-label="Popular lodging locations">
+                        <span>Popular nearby:</span>
+                        <a href="findlodging.html">Near UCLM</a>
+                        <a href="findlodging.html">Mandaue City</a>
+                        <a href="findlodging.html">Maguikay</a>
+                    </div>
                     <div class="hero-trust"><span class="trust-check" aria-hidden="true">✓</span> Student-focused. Budget-conscious. Close to campus.</div>
                 </div>
                 <div class="hero-visual">
+                    <div class="visual-badge visual-badge-top">
+                        <span aria-hidden="true">★</span>
+                        <div><strong>Student favorite</strong><small>Comfort near campus</small></div>
+                    </div>
                     <img
                         src="homepage-hero.png"
                         alt="Modern bedroom with a navy blue bed, curtains, and a study chair"
                         fetchpriority="high"
                     >
+                    <div class="visual-badge visual-badge-bottom">
+                        <strong>9+</strong>
+                        <span>Places to explore</span>
+                    </div>
                     <div class="photo-caption">
                         <span class="caption-icon" aria-hidden="true">⌂</span>
                         <span>
@@ -75,6 +87,54 @@
                             <small>Find a place that feels right.</small>
                         </span>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="discover-section" aria-labelledby="discover-title">
+            <div class="section-container">
+                <header class="discover-heading">
+                    <div>
+                        <p class="eyebrow">Explore your options</p>
+                        <h2 id="discover-title">A stay for every kind of student</h2>
+                    </div>
+                    <a class="discover-link" href="findlodging.html">View all lodging <span aria-hidden="true">→</span></a>
+                </header>
+
+                <div class="discover-grid">
+                    <a class="discover-card" href="findlodging.html">
+                        <img src="roomm1.jpg" alt="Student bunk bed room" loading="lazy">
+                        <span class="discover-card-tag">From ₱2,200 / month</span>
+                        <div class="discover-card-copy">
+                            <p>Shared and social</p>
+                            <h3>Student Dorm Rooms</h3>
+                            <span>Meet housemates and save on monthly rent <b aria-hidden="true">→</b></span>
+                        </div>
+                    </a>
+                    <a class="discover-card" href="findlodging.html">
+                        <img src="cozy-room.jpeg" alt="Bright and comfortable private room" loading="lazy">
+                        <span class="discover-card-tag">Quiet and private</span>
+                        <div class="discover-card-copy">
+                            <p>Make it your own</p>
+                            <h3>Private Rooms</h3>
+                            <span>A comfortable space for focus and rest <b aria-hidden="true">→</b></span>
+                        </div>
+                    </a>
+                    <a class="discover-card" href="findlodging.html">
+                        <img src="roomm4.jpeg" alt="Fully furnished study room" loading="lazy">
+                        <span class="discover-card-tag">Fully furnished</span>
+                        <div class="discover-card-copy">
+                            <p>Move-in ready</p>
+                            <h3>Units and Apartments</h3>
+                            <span>More space for independent student life <b aria-hidden="true">→</b></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="homepage-stats" aria-label="RENTME highlights">
+                    <div><strong>9+</strong><span>Available listings</span></div>
+                    <div><strong>3</strong><span>Convenient areas</span></div>
+                    <div><strong>1</strong><span>Simple place to compare</span></div>
                 </div>
             </div>
         </section>
