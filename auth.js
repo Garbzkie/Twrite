@@ -9,6 +9,43 @@ const logoutLink = document.querySelector("#logout-nav");
 const ownerOnlyContent = document.querySelector("[data-owner-only]");
 const authenticatedContent = document.querySelector("[data-authenticated-only]");
 const lodgingLinks = document.querySelectorAll('a[href="findlodging.html"]');
+const mobileMenuButton = document.querySelector(".mobile-menu-button");
+const primaryNavigation = document.querySelector(".primary-nav");
+
+function closeMobileNavigation() {
+    if (!mobileMenuButton || !primaryNavigation) return;
+    mobileMenuButton.setAttribute("aria-expanded", "false");
+    mobileMenuButton.setAttribute("aria-label", "Open navigation");
+    primaryNavigation.classList.remove("is-open");
+}
+
+if (mobileMenuButton && primaryNavigation) {
+    mobileMenuButton.addEventListener("click", () => {
+        const isOpen = mobileMenuButton.getAttribute("aria-expanded") === "true";
+        mobileMenuButton.setAttribute("aria-expanded", String(!isOpen));
+        mobileMenuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
+        primaryNavigation.classList.toggle("is-open", !isOpen);
+    });
+
+    for (const link of primaryNavigation.querySelectorAll("a")) {
+        link.addEventListener("click", closeMobileNavigation);
+    }
+
+    document.addEventListener("click", (event) => {
+        if (!event.target.closest(".site-header")) closeMobileNavigation();
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            closeMobileNavigation();
+            mobileMenuButton.focus();
+        }
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 680) closeMobileNavigation();
+    });
+}
 
 if (ownerRentLink) ownerRentLink.hidden = !isOwner;
 if (ownerRentCallToAction) ownerRentCallToAction.hidden = !isOwner;
