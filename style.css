@@ -2197,13 +2197,19 @@ body.content-page .privacy-block > p {
 		width: calc(100% - 36px);
 		min-height: 0;
 		grid-template-columns: 1fr;
-		gap: 24px;
-		padding: 30px 0;
+		gap: 22px;
+		padding: 32px 0 38px;
 	}
 
 	.hero-copy {
 		max-width: 600px;
+		margin: 0 auto;
 		padding: 0;
+		text-align: center;
+	}
+
+	.hero-copy .eyebrow {
+		text-align: center;
 	}
 
 	.hero h1 {
@@ -2212,6 +2218,8 @@ body.content-page .privacy-block > p {
 	}
 
 	.hero-copy > p:not(.eyebrow) {
+		margin-right: auto;
+		margin-left: auto;
 		font-size: 14px;
 		line-height: 1.6;
 	}
@@ -2222,8 +2230,9 @@ body.content-page .privacy-block > p {
 
 	.hero-actions {
 		display: grid;
+		max-width: 420px;
 		gap: 7px;
-		margin-top: 14px;
+		margin: 18px auto 0;
 	}
 
 	.button {
@@ -2236,7 +2245,8 @@ body.content-page .privacy-block > p {
 
 	.hero-trust {
 		margin-top: 14px;
-		align-items: flex-start;
+		justify-content: center;
+		align-items: center;
 		font-size: 11px;
 		line-height: 1.35;
 	}
@@ -2552,4 +2562,3 @@ body.content-page .privacy-block > p {
  * - Update page text and FAQ answers in index.html.
  * - Adjust tablet and mobile layouts in the media queries above.
  */
-
