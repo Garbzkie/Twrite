@@ -2202,6 +2202,7 @@ body.content-page .privacy-block > p {
 	}
 
 	.hero-copy {
+		grid-row: 2;
 		max-width: 600px;
 		margin: 0 auto;
 		padding: 0;
@@ -2252,6 +2253,7 @@ body.content-page .privacy-block > p {
 	}
 
 	.hero-visual {
+		grid-row: 1;
 		width: min(100%, 560px);
 		margin: 0 auto;
 	}
